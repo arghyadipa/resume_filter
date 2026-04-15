@@ -1,0 +1,30 @@
+Senior Machine Learning Engineer
+
+About the Role
+We are looking for a Senior Machine Learning Engineer to join our AI team and drive the development of production-grade ML systems. You will work on cutting-edge NLP and computer vision projects, building scalable, high-performance models that serve millions of users.
+
+Responsibilities
+- Design, develop, and deploy machine learning models for NLP and computer vision applications
+- Build and maintain scalable ML pipelines using cloud infrastructure
+- Optimize model performance for latency and throughput in production environments
+- Collaborate with data engineers and product teams to define ML solutions
+- Mentor junior engineers and contribute to technical architecture decisions
+- Conduct A/B testing and experiment tracking to validate model improvements
+- Write clean, well-tested production code following best practices
+
+Requirements
+- 5+ years of experience in machine learning or related field
+- Strong proficiency in Python and ML frameworks (PyTorch, TensorFlow)
+- Experience with NLP techniques: transformers, BERT, text classification, named entity recognition
+- Familiarity with computer vision: CNNs, object detection, image segmentation
+- Experience with cloud platforms (AWS, GCP, or Azure) and containerization (Docker, Kubernetes)
+- Strong understanding of data structures and algorithms
+- Experience with MLOps tools: MLflow, Kubeflow, or similar
+- Proficiency in SQL and experience with big data tools (Spark, Hadoop)
+- Excellent communication skills and ability to work in cross-functional teams
+
+Nice to Have
+- Experience with distributed training and model parallelism
+- Publications in top ML conferences (NeurIPS, ICML, CVPR)
+- Contributions to open-source ML projects
+- Experience with LLMs and generative AI

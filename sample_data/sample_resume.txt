@@ -1,0 +1,39 @@
+John Doe
+john.doe@email.com | (555) 123-4567 | linkedin.com/in/johndoe | github.com/johndoe
+
+SUMMARY
+Passionate software engineer with 3 years of experience in building web applications and data pipelines. Interested in machine learning and cloud computing.
+
+SKILLS
+Python, Java, JavaScript, SQL, React, Node.js, Flask, PostgreSQL, MongoDB, Git, Docker, AWS, Pandas, NumPy, Scikit-learn, HTML/CSS
+
+EXPERIENCE
+
+Software Engineer | TechCorp Inc. | June 2022 - Present
+- Developed RESTful APIs using Flask and PostgreSQL serving 10K+ daily users
+- Built data processing pipelines with Python and Pandas for analytics dashboards
+- Deployed microservices on AWS EC2 with Docker containers
+- Collaborated with cross-functional teams in Agile sprints
+
+Junior Developer | StartupXYZ | Jan 2021 - May 2022
+- Built responsive frontend components using React and JavaScript
+- Integrated third-party APIs for payment processing and notifications
+- Wrote unit tests achieving 85% code coverage
+- Participated in code reviews and technical documentation
+
+PROJECTS
+
+Customer Churn Prediction
+- Built a machine learning model using Scikit-learn to predict customer churn
+- Achieved 89% accuracy using Random Forest and feature engineering
+- Deployed model as a REST API using Flask on AWS
+
+Personal Portfolio Website
+- Designed and developed a responsive portfolio using React and Node.js
+- Implemented CI/CD pipeline with GitHub Actions for automated deployment
+
+EDUCATION
+
+Bachelor of Science in Computer Science
+State University | Graduated May 2020
+GPA: 3.6/4.0 | Dean's List
